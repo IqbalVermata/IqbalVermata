@@ -1,16 +1,20 @@
-## Hi there 👋
+# Halo, saya Muhamad Iqbal Saputra 👋
 
-<!--
-**IqbalVermata/IqbalVermata** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Fresh Graduate S1 Informatika dari Universitas Muhammadiyah Banten (2026), berdomisili di Tangerang, Banten.
 
-Here are some ideas to get you started:
+Saya memiliki fokus dan minat karier di bidang **IT Support / Helpdesk**, **Network Operations (NOC)**, dan **Cybersecurity (Blue Team / Infrastructure Security)**. Saya senang menganalisis alur kerja jaringan, mengidentifikasi celah konfigurasi sistem, serta menyusun dokumentasi teknis dan panduan perbaikan (*hardening*) yang mudah diterapkan.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Keahlian & Tools
+- **Jaringan & Infrastruktur:** MikroTik RouterOS (CLI, Winbox, ACL), TCP/IP, DNS, SSH, SSL/TLS, WireGuard.
+- **Security Assessment & Auditing:** `nmap`, `testssl.sh`, `openssl`, `ssh-audit`, `nikto`, `wfuzz`, `smbclient`, `hydra`, `slowhttptest`.
+- **Hardening & Sistem:** Hardening RouterOS, Konfigurasi Web Server (Apache/Nginx), Windows Local Security Policy, Linux Dasar, MySQL/MariaDB.
+- **Pengujian Sistem:** Black-Box Testing, White-Box Testing, Penyusunan Laporan Teknis.
+
+### 📂 Portofolio Proyek
+1. **[External Infrastructure VAPT & Hardening Guide (189 IP)]([Link Repositori VAPT 189 IP])** — Pemetaan permukaan serangan, validasi kerentanan layanan jaringan/web, uji ketahanan Layer 7 DoS, dan panduan remediasi 11 langkah.
+2. **[Audit Keamanan & Hardening Gateway MikroTik RouterOS v7.16.2]([Link Repositori VAPT MikroTik])** — Evaluasi konfigurasi SSH/layanan gateway serta penyusunan skrip hardening berbasis CLI.
+3. **[Sistem Pendukung Keputusan (SPK) Pemilihan Bahan Kain - Metode TOPSIS]([Link Repositori Skripsi])** — Aplikasi web berbasis PHP dan MySQL yang diuji menggunakan metode White-Box dan Black-Box.
+
+### 📫 Kontak
+- **LinkedIn:** https://www.linkedin.com/in/muhamad-iqbal-saputra-02558a371
+- **Email:** putraiqbal.id@gmail.com
