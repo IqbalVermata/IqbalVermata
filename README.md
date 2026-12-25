@@ -17,5 +17,5 @@ Saya memiliki fokus dan minat karier di bidang **IT Support / Helpdesk**, **Netw
 4. **[Sistem Pendukung Keputusan (SPK) Pemilihan Bahan Kain - Metode TOPSIS](https://github.com/IqbalVermata/spk-pemilihan-bahan-kain-topsis)** — Aplikasi web berbasis PHP dan MySQL yang diuji menggunakan metode White-Box dan Black-Box.
 
 ### 📫 Kontak
-- **LinkedIn:** https://linkedin.com
+- **LinkedIn:** www.linkedin.com/in/muhbalput
 - **Email:** putraiqbal.id@gmail.com
